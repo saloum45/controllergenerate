@@ -173,7 +173,7 @@ EOT;
 
 Route::post('/login', [UserController::class, 'login']);
 Route::post('/logout', [UserController::class, 'logout']);
-Route::put('/mot_de_passe_update', [UserController::class, 'mot_de_passe_update']);
+Route::put('/password_update', [UserController::class, 'password_update']);
 EOT;
         }
 
