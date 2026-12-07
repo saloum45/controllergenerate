@@ -1,6 +1,6 @@
 {
     "name": "saloum45/controllergenerate",
-    "description": "😊Un package Laravel qui facilite la génération dynamique d'API😊",
+    "description": "😊Un package Laravel qui facilite la génération dynamique d'API, avec tout les crud😊",
     "author": "Chitari Tech",
     "type": "library",
     "license": "MIT",
